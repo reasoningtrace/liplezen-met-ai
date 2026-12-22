@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "Daarom ben ik de heer Sybrand Buma heel dankbaar dat hij zich de komende weken wil inzetten om met de meerderheid van de Kamer tot dit soort goede afspraken te komen. Die moeten ervoor zorgen",
+ "transcript": "En dat is ook voor mij een van de redenen dat ik het zo belangrijk vind dat we op die manier verdergaan met onze steun voor Oekraïne, ook vanuit Europa. Dan zijn er ook nog een aantal vragen.",
+ "sentences": [
+  {
+   "text": "En dat is ook voor mij een van de redenen dat ik het zo belangrijk vind dat we op die manier verdergaan met onze steun voor Oekraïne, ook vanuit Europa.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Dan zijn er ook nog een aantal vragen.",
+   "confidence_pct": 8
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipronding, lipsluiting, kaakbewegingen, zichtbare tanden en spreekpauzes. Vervolgens heb ik mogelijke klanken gecombineerd met gangbare Nederlandse parlementaire formuleringen. De percentages geven mijn geschatte zekerheid over de volledige letterlijke zin weer. Zonder geluid blijven veel klanken visueel nauwelijks te onderscheiden. De tekst is daarom een speculatieve reconstructie.",
+ "_condition": "C2_blind",
+ "_clip": "brekelmans_a",
+ "_model": "gpt-6.3-astra"
+}

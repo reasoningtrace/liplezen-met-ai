@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "hebben we vorige week met elkaar gezien hoe dat zijn beloop heeft gehad. En dat is in feite een heel belangrijk handwerk voor wat je met die begrotingen vervolgens kan doen. Ik heb het idee dat op die begrotingen al flink",
+ "transcript": "Ja, voorzitter, mijn vraag is hoe de minister hierop reageert. En die vraag wil ik ook maar gelijk stellen aan minister-president Schoof. Hij heeft het net over de rol van Nederland.",
+ "sentences": [
+  {
+   "text": "Ja, voorzitter, mijn vraag is hoe de minister hierop reageert.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "En die vraag wil ik ook maar gelijk stellen aan minister-president Schoof.",
+   "confidence_pct": 4
+  },
+  {
+   "text": "Hij heeft het net over de rol van Nederland.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipronding, mondopening, lipsluiting en spreekpauzes. Ik heb mogelijke klanken gecombineerd met gangbare Nederlandse parlementaire formuleringen. De volledige tekst is een zeer onzekere reconstructie. Vooral de persoonsnaam en inhoudelijke woorden zijn speculatief. De percentages geven mijn geschatte zekerheid over de letterlijke juistheid per zin weer.",
+ "_condition": "C2_blind",
+ "_clip": "paternotte_b",
+ "_model": "gpt-6.3-astra"
+}

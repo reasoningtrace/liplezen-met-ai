@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het kabinet in samenspraak met de coalitiefracties heel duidelijk kiezen met welke partijen we dat gaan doen, zodat je die gesprekken ook goed kan afronden met elkaar. Maar we constateren ook dat heel veel partijen hier vanavond zeggen wij willen",
+ "transcript": "Voorzitter, heel veel mensen in Nederland zullen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag mee bezig zijn. En dat begrijp ik heel goed.",
+ "sentences": [
+  {
+   "text": "Voorzitter, heel veel mensen in Nederland zullen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag mee bezig zijn.",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En dat begrijp ik heel goed.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van de politieke context, Jettens gebruikelijke spreekstijl en een geschat spreektempo voor twaalf seconden. Zonder beeld of geluid kan ik de letterlijke bewoordingen niet vaststellen. De percentages betreffen de geschatte kans op een woordelijk juiste zin.",
+ "_condition": "C0_guess",
+ "_clip": "jetten_b",
+ "_model": "gpt-6.3-astra"
+}

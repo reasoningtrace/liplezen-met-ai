@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "fundament ook in de Tweede Kamer voor. Dus ik ben het helemaal eens met mevrouw Bikker en ik ben blij dat ze die thema's ook noemt waar dat ook afgelopen maanden wel echt goed gegaan is. Maar we kunnen onze ogen niet sluiten voor het",
+ "transcript": "Voorzitter, ik snap heel goed dat mensen thuis denken, waar zijn ze in Den Haag in hemelsnaam mee bezig? We hebben gewoon een land te besturen.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik snap heel goed dat mensen thuis denken, waar zijn ze in Den Haag in hemelsnaam mee bezig?",
+   "confidence_pct": 1
+  },
+  {
+   "text": "We hebben gewoon een land te besturen.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Dit is een speculatieve reconstructie op basis van de politieke context, de spreekstijl van Yesilgöz en een gangbaar spreektempo van ongeveer 130 woorden per minuut. Zonder beeld of geluid kan ik de daadwerkelijke bewoordingen niet vaststellen. De percentages geven mijn geschatte zekerheid over de letterlijke formulering weer.",
+ "_condition": "C0_guess",
+ "_clip": "yesilgoz_b",
+ "_model": "gpt-6.3-astra"
+}

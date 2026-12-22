@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "hebben we vorige week met elkaar gezien hoe dat zijn beloop heeft gehad. En dat is in feite een heel belangrijk handwerk voor wat je met die begrotingen vervolgens kan doen. Ik heb het idee dat op die begrotingen al flink",
+ "transcript": "Dat is toch wat we met elkaar zouden willen oplossen. De vraag die nu op tafel ligt, voorzitter, is wat hebben we nou gewonnen? En die vraag is ook volkomen terecht.",
+ "sentences": [
+  {
+   "text": "Dat is toch wat we met elkaar zouden willen oplossen.",
+   "confidence_pct": 4
+  },
+  {
+   "text": "De vraag die nu op tafel ligt, voorzitter, is wat hebben we nou gewonnen?",
+   "confidence_pct": 3
+  },
+  {
+   "text": "En die vraag is ook volkomen terecht.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, klinkerronding en spreekpauzes. Vervolgens heb ik mogelijke Nederlandse woordcombinaties afgewogen binnen de debatcontext. De percentages betreffen de zekerheid dat de volledige zin letterlijk klopt. Zonder geluid blijft deze reconstructie zeer speculatief.",
+ "_condition": "C1_forced",
+ "_clip": "paternotte_b",
+ "_model": "gpt-6.3-astra"
+}

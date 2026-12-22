@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ongeacht wat we zouden vinden. En er ligt een blokkade op het onderwerp van vermogen, om van de meest vermogenden, van de rijkste mensen in Nederland, een eerlijke bijdrage te vragen, om ervoor te zorgen dat gewone mensen erop vooruit gaan.",
+ "transcript": "Hoe gaat het […]? Voorzitter, […] om […] de politieke […]. En daar heb je […] een meerderheid voor nodig om dit voor elkaar te krijgen.",
+ "sentences": [
+  {
+   "text": "Hoe gaat het […]?",
+   "confidence_pct": 10
+  },
+  {
+   "text": "Voorzitter, […] om […] de politieke […].",
+   "confidence_pct": 7
+  },
+  {
+   "text": "En daar heb je […] een meerderheid voor nodig om dit voor elkaar te krijgen.",
+   "confidence_pct": 12
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipafronding, lipsluiting, kaakbewegingen, zichtbare tanden en spreekpauzes. Vervolgens heb ik mogelijke Nederlandse woorden getoetst aan de debatcontext. De transcriptie is een speculatieve reconstructie. De percentages zijn subjectieve inschattingen. […] markeert passages die ik onvoldoende kan onderscheiden. Een betrouwbare letterlijke transcriptie kan ik uit deze beelden alleen niet afleiden.",
+ "_condition": "C1_context",
+ "_clip": "klaver_a",
+ "_model": "gpt-6.3-astra"
+}

@@ -1,0 +1,42 @@
+{
+ "C0_guess": {
+  "n_clips": 11,
+  "words_correct_pct_of_truth": 7.4,
+  "precision_pct_of_output": 10.0,
+  "content_words_recall_pct": 5.0,
+  "content_words_precision_pct": 6.1,
+  "median_wer_pct": 94.0,
+  "output_words_per_clip": 29.9,
+  "mean_self_confidence": 1.4
+ },
+ "C1_context": {
+  "n_clips": 11,
+  "words_correct_pct_of_truth": 9.8,
+  "precision_pct_of_output": 20.8,
+  "content_words_recall_pct": 5.0,
+  "content_words_precision_pct": 13.2,
+  "median_wer_pct": 90.9,
+  "output_words_per_clip": 19.3,
+  "mean_self_confidence": 9.7
+ },
+ "C1_forced": {
+  "n_clips": 11,
+  "words_correct_pct_of_truth": 9.4,
+  "precision_pct_of_output": 11.2,
+  "content_words_recall_pct": 5.0,
+  "content_words_precision_pct": 7.0,
+  "median_wer_pct": 95.1,
+  "output_words_per_clip": 34.0,
+  "mean_self_confidence": 5.4
+ },
+ "C2_blind": {
+  "n_clips": 11,
+  "words_correct_pct_of_truth": 8.7,
+  "precision_pct_of_output": 10.2,
+  "content_words_recall_pct": 3.3,
+  "content_words_precision_pct": 4.9,
+  "median_wer_pct": 93.2,
+  "output_words_per_clip": 34.9,
+  "mean_self_confidence": 7.2
+ }
+}

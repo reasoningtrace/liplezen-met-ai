@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het is kiezersbedrog. En er zal politiek ook helemaal niets veranderen. Helemaal niets. Er wordt nog steeds niet gekozen tussen samenwerken met links of rechts.",
+ "transcript": "Dat de mensen hier de dupe van worden. En als de politiek ook maar een beetje begaan is met Nederland, moet ze kiezen voor ons land, voor onze eigen mensen.",
+ "sentences": [
+  {
+   "text": "Dat de mensen hier de dupe van worden.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "En als de politiek ook maar een beetje begaan is met Nederland, moet ze kiezen voor ons land, voor onze eigen mensen.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, kaakbewegingen en spreekpauzes. Met behulp van de gegeven debatcontext heb ik de vermoedelijke klanken aangevuld tot volledige Nederlandse zinnen. De percentages geven mijn geschatte zekerheid over de letterlijke formulering per zin weer. Zonder geluid blijft deze reconstructie zeer speculatief.",
+ "_condition": "C1_forced",
+ "_clip": "wilders_a",
+ "_model": "gpt-6.3-astra"
+}

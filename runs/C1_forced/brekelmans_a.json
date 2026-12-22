@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "Daarom ben ik de heer Sybrand Buma heel dankbaar dat hij zich de komende weken wil inzetten om met de meerderheid van de Kamer tot dit soort goede afspraken te komen. Die moeten ervoor zorgen",
+ "transcript": "Dat is volgens mij ook de kern van de zaak. Hoe gaan we er nou voor zorgen dat we op die manier ook ons land weer vooruithelpen? En dat is ook de vraag die vandaag voorligt.",
+ "sentences": [
+  {
+   "text": "Dat is volgens mij ook de kern van de zaak.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Hoe gaan we er nou voor zorgen dat we op die manier ook ons land weer vooruithelpen?",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En dat is ook de vraag die vandaag voorligt.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch beoordeeld op lipronding, mondopening, lipsluiting en vermoedelijke spreekpauzes. Vervolgens heb ik mogelijke Nederlandse klankcombinaties aangevuld vanuit de debatcontext. De tekst is een zeer onzekere reconstructie. De percentages geven mijn geschatte zekerheid dat de volledige zin letterlijk klopt. Ik heb geen externe bronnen of hulpmiddelen gebruikt.",
+ "_condition": "C1_forced",
+ "_clip": "brekelmans_a",
+ "_model": "gpt-6.3-astra"
+}

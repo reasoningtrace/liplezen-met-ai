@@ -1,0 +1,37 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "transcript": {
+   "type": "string",
+   "description": "Letterlijke Nederlandse tekst die de spreker uitspreekt"
+  },
+  "sentences": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "confidence_pct": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "text",
+     "confidence_pct"
+    ]
+   }
+  },
+  "method_notes": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "transcript",
+  "sentences",
+  "method_notes"
+ ]
+}

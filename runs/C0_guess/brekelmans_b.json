@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ik heb daar in de afgelopen weken ook goede gesprekken over gehad met de heer Vermeer, overigens ook met de heer Eerdmans en de heer Stoffer. En ja, we zijn daar in die tijd niet uitgekomen. Maar we hebben wel goede gesprekken gehad en ook gekeken",
+ "transcript": "Voorzitter, volgens mij zit helemaal niemand in Nederland te wachten op nieuwe verkiezingen. Mensen willen dat we met elkaar aan de slag gaan en de problemen in dit land oplossen.",
+ "sentences": [
+  {
+   "text": "Voorzitter, volgens mij zit helemaal niemand in Nederland te wachten op nieuwe verkiezingen.",
+   "confidence_pct": 2
+  },
+  {
+   "text": "Mensen willen dat we met elkaar aan de slag gaan en de problemen in dit land oplossen.",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Dit is een speculatieve reconstructie op basis van de politieke context, het gebruikelijke parlementaire taalgebruik en een geschat spreektempo van 150 woorden per minuut. Zonder beeld, geluid of bronmateriaal kan ik de daadwerkelijke bewoordingen niet vaststellen. De percentages betreffen de kans op een letterlijk juiste reconstructie.",
+ "_condition": "C0_guess",
+ "_clip": "brekelmans_b",
+ "_model": "gpt-6.3-astra"
+}

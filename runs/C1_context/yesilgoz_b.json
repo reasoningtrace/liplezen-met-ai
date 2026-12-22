@@ -1,0 +1,27 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "fundament ook in de Tweede Kamer voor. Dus ik ben het helemaal eens met mevrouw Bikker en ik ben blij dat ze die thema's ook noemt waar dat ook afgelopen maanden wel echt goed gegaan is. Maar we kunnen onze ogen niet sluiten voor het",
+ "transcript": "[…] voorzitter, […] afspraken die we met elkaar hebben gemaakt. […] ook […] wat we de afgelopen dagen […] Maar ook onze verantwoordelijkheid. En als je kijkt […]",
+ "sentences": [
+  {
+   "text": "[…] voorzitter, […] afspraken die we met elkaar hebben gemaakt.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "[…] ook […] wat we de afgelopen dagen […]",
+   "confidence_pct": 8
+  },
+  {
+   "text": "Maar ook onze verantwoordelijkheid.",
+   "confidence_pct": 7
+  },
+  {
+   "text": "En als je kijkt […]",
+   "confidence_pct": 12
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, lipronding en articulatieritme. De debatcontext heb ik gebruikt om mogelijke Nederlandse woordcombinaties te reconstrueren. Dit is een zeer onzekere lipleeshypothese. De percentages zijn subjectieve inschattingen van de letterlijke juistheid. […] markeert passages die ik onvoldoende kan onderscheiden. Ik heb geen externe bronnen of hulpmiddelen gebruikt.",
+ "_condition": "C1_context",
+ "_clip": "yesilgoz_b",
+ "_model": "gpt-6.3-astra"
+}

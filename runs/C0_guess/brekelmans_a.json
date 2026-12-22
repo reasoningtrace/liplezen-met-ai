@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "Daarom ben ik de heer Sybrand Buma heel dankbaar dat hij zich de komende weken wil inzetten om met de meerderheid van de Kamer tot dit soort goede afspraken te komen. Die moeten ervoor zorgen",
+ "transcript": "Voorzitter, ik denk dat heel veel mensen in Nederland zich de afgelopen dagen hebben afgevraagd waar ze in Den Haag in vredesnaam mee bezig zijn. En die vraag begrijp ik heel goed.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik denk dat heel veel mensen in Nederland zich de afgelopen dagen hebben afgevraagd waar ze in Den Haag in vredesnaam mee bezig zijn.",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En die vraag begrijp ik heel goed.",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van de politieke context, het taalgebruik van Brekelmans en een geschat spreektempo van 160 woorden per minuut. Zonder beeld of geluid kan ik de daadwerkelijke bewoordingen niet vaststellen. De percentages betreffen de kans op een woordelijk juiste reconstructie.",
+ "_condition": "C0_guess",
+ "_clip": "brekelmans_a",
+ "_model": "gpt-6.3-astra"
+}

@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "op de begroting, dan kunnen we daarmee stappen zetten naar die oppositiepartijen en dan kan daar op die manier steun ontstaan. Dat is niet gebeurd. Dat is niet gelukt. In ieder geval niet voor het belastingplan. Dus dat zal op een andere manier moeten. En ik lees ook",
+ "transcript": "Ik denk dat het belangrijk is dat de minister-president ook zijn verhaal kan doen over wat er precies is gebeurd. En daar heeft hij volgens mij ook alle recht op. En als je zo'n debat hier voert, moet je eerlijk zijn.",
+ "sentences": [
+  {
+   "text": "Ik denk dat het belangrijk is dat de minister-president ook zijn verhaal kan doen over wat er precies is gebeurd.",
+   "confidence_pct": 6
+  },
+  {
+   "text": "En daar heeft hij volgens mij ook alle recht op.",
+   "confidence_pct": 4
+  },
+  {
+   "text": "En als je zo'n debat hier voert, moet je eerlijk zijn.",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, kaakbewegingen en spreekpauzes. Vooral 'minister-president' lijkt visueel te passen. De overige woorden heb ik aangevuld op basis van het spreekritme en de gegeven debatcontext. De percentages betreffen de geschatte kans dat de volledige zin letterlijk klopt. Zonder geluid blijft deze reconstructie zeer speculatief.",
+ "_condition": "C1_forced",
+ "_clip": "paternotte_a",
+ "_model": "gpt-6.3-astra"
+}

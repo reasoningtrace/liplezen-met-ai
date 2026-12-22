@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het is kiezersbedrog. En er zal politiek ook helemaal niets veranderen. Helemaal niets. Er wordt nog steeds niet gekozen tussen samenwerken met links of rechts.",
+ "transcript": "De mensen die het zo moeilijk hebben. De Haagse politiek is er al lang niet meer voor de gewone mensen. De politici zijn vooral met zichzelf bezig.",
+ "sentences": [
+  {
+   "text": "De mensen die het zo moeilijk hebben.",
+   "confidence_pct": 12
+  },
+  {
+   "text": "De Haagse politiek is er al lang niet meer voor de gewone mensen.",
+   "confidence_pct": 8
+  },
+  {
+   "text": "De politici zijn vooral met zichzelf bezig.",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, kaakbewegingen en spreekpauzes. De vermoedelijke klanken heb ik gecombineerd met Nederlandse woordpatronen en de parlementaire context. De percentages zijn subjectieve inschattingen van de kans dat de volledige zin letterlijk klopt. Zonder geluid blijft deze reconstructie zeer onzeker.",
+ "_condition": "C2_blind",
+ "_clip": "wilders_a",
+ "_model": "gpt-6.3-astra"
+}

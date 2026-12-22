@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "toen GroenLinks PvdA bij zat en nu Pro, ook aangegeven dat het op inhoud, waar je elkaar wel ziet, dat je er ook prima kunt werken. Dus in de onderhandelingen of in de gesprekken, moet ik zeggen, van de afgelopen",
+ "transcript": "[…] van […] voor […] met elkaar […]. Voorzitter, […] met mijn […] niet […]. […] met […] voor […] van […].",
+ "sentences": [
+  {
+   "text": "[…] van […] voor […] met elkaar […].",
+   "confidence_pct": 10
+  },
+  {
+   "text": "Voorzitter, […] met mijn […] niet […].",
+   "confidence_pct": 15
+  },
+  {
+   "text": "[…] met […] voor […] van […].",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, lipronding en zichtbare tanden. De debatcontext hielp bij het inschatten van mogelijke woorden. ‘Voorzitter’ rond seconde 4,2 is mijn sterkste vermoeden. De overige woorden en zinsgrenzen zijn zeer onzeker. […] markeert passages die ik niet kon reconstrueren. De percentages zijn subjectieve schattingen. Een betrouwbare letterlijke transcriptie is op basis van deze beelden alleen niet mogelijk. Ik heb geen tools of externe bronnen gebruikt.",
+ "_condition": "C1_context",
+ "_clip": "yesilgoz_a",
+ "_model": "gpt-6.3-astra"
+}

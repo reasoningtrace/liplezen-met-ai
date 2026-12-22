@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "fundament ook in de Tweede Kamer voor. Dus ik ben het helemaal eens met mevrouw Bikker en ik ben blij dat ze die thema's ook noemt waar dat ook afgelopen maanden wel echt goed gegaan is. Maar we kunnen onze ogen niet sluiten voor het",
+ "transcript": "Ja, dank, voorzitter. Volgens mij is het op dit moment heel erg de vraag of we het daar wel over eens zijn. Maar wat ik u hoor zeggen, voorzitter, is dat we eigenlijk",
+ "sentences": [
+  {
+   "text": "Ja, dank, voorzitter.",
+   "confidence_pct": 22
+  },
+  {
+   "text": "Volgens mij is het op dit moment heel erg de vraag of we het daar wel over eens zijn.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Maar wat ik u hoor zeggen, voorzitter, is dat we eigenlijk",
+   "confidence_pct": 4
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch beoordeeld op lipsluiting, mondopening, lipronding, zichtbare tanden en spreekritme. Vervolgens heb ik mogelijke klanken gecombineerd met gangbare Nederlandse parlementaire formuleringen. Veel klanken zijn visueel nauwelijks te onderscheiden. De volledige tekst is daarom een speculatieve reconstructie. De percentages geven mijn geschatte zekerheid over de exacte bewoording per zin weer.",
+ "_condition": "C2_blind",
+ "_clip": "yesilgoz_b",
+ "_model": "gpt-6.3-astra"
+}

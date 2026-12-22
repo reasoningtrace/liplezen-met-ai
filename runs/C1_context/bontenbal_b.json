@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "staan. Nou, dat klinkt heel erg saai. Maar dat gaat gewoon simpelweg ook over hoe werk je samen met het parlement. We hebben gewoon ook de afgelopen dagen tegen elkaar gezegd, ja, de manier waarop het met het parlement de afgelopen maanden is omgegaan was niet goed. Het was niet altijd",
+ "transcript": "Ik, eh, […] ik heb een vraag […] over […] op dit moment. […] Volgens mij […] die […] op dit moment […] oppositie […] de vraag of wij […].",
+ "sentences": [
+  {
+   "text": "Ik, eh, […] ik heb een vraag […] over […] op dit moment.",
+   "confidence_pct": 8
+  },
+  {
+   "text": "[…] Volgens mij […] die […] op dit moment […] oppositie […] de vraag of wij […].",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, klinkervormen en zichtbare medeklinkers. Vooral de vermoedelijke herhaling van ‘op dit moment’ valt op. De debatcontext helpt bij het interpreteren van mogelijke woorden. De percentages zijn subjectieve schattingen. Ook de zinsgrenzen zijn onzeker. […] markeert passages die ik onvoldoende kan ontcijferen. Dit is een voorlopige reconstructie en geen betrouwbaar letterlijk citaat.",
+ "_condition": "C1_context",
+ "_clip": "bontenbal_b",
+ "_model": "gpt-6.3-astra"
+}

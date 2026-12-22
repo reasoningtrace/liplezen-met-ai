@@ -1,0 +1,27 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "op de begroting, dan kunnen we daarmee stappen zetten naar die oppositiepartijen en dan kan daar op die manier steun ontstaan. Dat is niet gebeurd. Dat is niet gelukt. In ieder geval niet voor het belastingplan. Dus dat zal op een andere manier moeten. En ik lees ook",
+ "transcript": "Het gaat ook om al die mensen die op dit moment gewoon niet meer weten waar ze aan toe zijn. En daar wil ik toch ook wel een antwoord op. En dat is ook precies mijn punt. En ik denk dat we",
+ "sentences": [
+  {
+   "text": "Het gaat ook om al die mensen die op dit moment gewoon niet meer weten waar ze aan toe zijn.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "En daar wil ik toch ook wel een antwoord op.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "En dat is ook precies mijn punt.",
+   "confidence_pct": 12
+  },
+  {
+   "text": "En ik denk dat we",
+   "confidence_pct": 6
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipronding, lipsluiting, zichtbare tanden, kaakbewegingen en spreekpauzes. Vervolgens heb ik mogelijke Nederlandse klankreeksen gecombineerd met de parlementaire context. De percentages zijn subjectieve schattingen van de kans dat de volledige zin letterlijk klopt. Zonder geluid blijven veel klanken visueel vrijwel identiek. De tekst is daardoor een zeer onzekere reconstructie. Het fragment lijkt midden in een zin te eindigen.",
+ "_condition": "C2_blind",
+ "_clip": "paternotte_a",
+ "_model": "gpt-6.3-astra"
+}

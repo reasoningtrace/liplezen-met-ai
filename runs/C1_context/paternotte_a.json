@@ -1,0 +1,27 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "op de begroting, dan kunnen we daarmee stappen zetten naar die oppositiepartijen en dan kan daar op die manier steun ontstaan. Dat is niet gebeurd. Dat is niet gelukt. In ieder geval niet voor het belastingplan. Dus dat zal op een andere manier moeten. En ik lees ook",
+ "transcript": "[…] de manier waarop we met de oppositiepartijen […] hoe we met elkaar verder moeten. Daar […] even […] op. En dat is ook meteen mijn punt. Ik zei […]",
+ "sentences": [
+  {
+   "text": "[…] de manier waarop we met de oppositiepartijen […] hoe we met elkaar verder moeten.",
+   "confidence_pct": 9
+  },
+  {
+   "text": "Daar […] even […] op.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "En dat is ook meteen mijn punt.",
+   "confidence_pct": 14
+  },
+  {
+   "text": "Ik zei […]",
+   "confidence_pct": 8
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, kaakbewegingen en spreekpauzes. De debatcontext hielp bij het inschatten van mogelijke woordcombinaties. Dit is een zeer onzekere reconstructie. De percentages zijn subjectieve schattingen. […] markeert passages die ik onvoldoende kon onderscheiden. Zonder geluid kan ik de letterlijke tekst niet betrouwbaar vaststellen.",
+ "_condition": "C1_context",
+ "_clip": "paternotte_a",
+ "_model": "gpt-6.3-astra"
+}

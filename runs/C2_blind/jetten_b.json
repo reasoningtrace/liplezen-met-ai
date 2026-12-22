@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het kabinet in samenspraak met de coalitiefracties heel duidelijk kiezen met welke partijen we dat gaan doen, zodat je die gesprekken ook goed kan afronden met elkaar. Maar we constateren ook dat heel veel partijen hier vanavond zeggen wij willen",
+ "transcript": "Voorzitter. Vandaag staan we hier voor het eerst als kabinet, samen met de collega's die hier vandaag in vak K plaats hebben genomen. Voor velen van ons, maar ook zeker voor mij, is dit een bijzondere dag.",
+ "sentences": [
+  {
+   "text": "Voorzitter.",
+   "confidence_pct": 35
+  },
+  {
+   "text": "Vandaag staan we hier voor het eerst als kabinet, samen met de collega's die hier vandaag in vak K plaats hebben genomen.",
+   "confidence_pct": 12
+  },
+  {
+   "text": "Voor velen van ons, maar ook zeker voor mij, is dit een bijzondere dag.",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch beoordeeld op lipronding, mondopening, lipsluiting en spreekritme. Vervolgens heb ik de vermoedelijke klanken gecombineerd met de parlementaire context. De percentages zijn subjectieve inschattingen van de kans dat de volledige zin letterlijk klopt. Zonder geluid blijven veel klanken visueel nauwelijks te onderscheiden. Vooral de tweede helft is een speculatieve reconstructie.",
+ "_condition": "C2_blind",
+ "_clip": "jetten_b",
+ "_model": "gpt-6.3-astra"
+}

@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "Daarom ben ik de heer Sybrand Buma heel dankbaar dat hij zich de komende weken wil inzetten om met de meerderheid van de Kamer tot dit soort goede afspraken te komen. Die moeten ervoor zorgen",
+ "transcript": "Dank u wel, voorzitter. De afgelopen dagen […] over […] op de manier waarop […] moest worden […]. En dat is ook […].",
+ "sentences": [
+  {
+   "text": "Dank u wel, voorzitter.",
+   "confidence_pct": 35
+  },
+  {
+   "text": "De afgelopen dagen […] over […] op de manier waarop […] moest worden […].",
+   "confidence_pct": 8
+  },
+  {
+   "text": "En dat is ook […].",
+   "confidence_pct": 12
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluiting, mondronding, zichtbare tanden, kaakbewegingen en spreekpauzes. De debatcontext helpt bij het inschatten van mogelijke woorden. De reconstructie is zeer onzeker, omdat veel Nederlandse klanken visueel nauwelijks te onderscheiden zijn. […] markeert passages die ik niet betrouwbaar kan reconstrueren. De percentages zijn subjectieve schattingen. Ik heb geen externe bronnen of hulpmiddelen gebruikt.",
+ "_condition": "C1_context",
+ "_clip": "brekelmans_a",
+ "_model": "gpt-6.3-astra"
+}

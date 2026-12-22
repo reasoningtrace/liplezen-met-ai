@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "betekent dat we op persoonlijk vlak ook de komende tijd nog veel te doen hebben om ervoor te zorgen dat die samenwerking in kabinet en coalitie beter gaat. Dat beseffen we terdege en dat nemen we ook heel serieus. Daar hebben we",
+ "transcript": "Heb ook toen gezegd, ook naar aanleiding van de vraag die u toen stelde, dat het goed is om te kijken hoe we ook in de toekomst goed kunnen samenwerken. En dat hebben de coalitiepartijen ook op schrift gezet.",
+ "sentences": [
+  {
+   "text": "Heb ook toen gezegd, ook naar aanleiding van de vraag die u toen stelde, dat het goed is om te kijken hoe we ook in de toekomst goed kunnen samenwerken.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "En dat hebben de coalitiepartijen ook op schrift gezet.",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondopening, klinkerronding en spreekritme. Vervolgens heb ik mogelijke woorden gecombineerd met de gegeven debatcontext. Vooral ‘samenwerken’ en ‘coalitiepartijen’ lijken visueel te passen. De volledige tekst is een speculatieve reconstructie. De percentages geven mijn geschatte zekerheid over de letterlijke formulering per zin weer.",
+ "_condition": "C1_forced",
+ "_clip": "jetten_a",
+ "_model": "gpt-6.3-astra"
+}

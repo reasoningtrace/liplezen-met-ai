@@ -1,0 +1,27 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "staan. Nou, dat klinkt heel erg saai. Maar dat gaat gewoon simpelweg ook over hoe werk je samen met het parlement. We hebben gewoon ook de afgelopen dagen tegen elkaar gezegd, ja, de manier waarop het met het parlement de afgelopen maanden is omgegaan was niet goed. Het was niet altijd",
+ "transcript": "We hebben het hier volgens mij over, over een asielprobleem. We hebben daar een groot probleem. En dat zien we op dit moment ook. Maar als het om asielzoekers gaat, dan zegt u van ja, ho, wacht even, dat is toch zo.",
+ "sentences": [
+  {
+   "text": "We hebben het hier volgens mij over, over een asielprobleem.",
+   "confidence_pct": 9
+  },
+  {
+   "text": "We hebben daar een groot probleem.",
+   "confidence_pct": 7
+  },
+  {
+   "text": "En dat zien we op dit moment ook.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "Maar als het om asielzoekers gaat, dan zegt u van ja, ho, wacht even, dat is toch zo.",
+   "confidence_pct": 8
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, zichtbare tanden en kaakbewegingen. Die heb ik gekoppeld aan mogelijke Nederlandse klanken en parlementaire formuleringen. De tekst is mijn beste reconstructie. Zonder geluid blijven veel klanken visueel identiek. De percentages zijn subjectieve schattingen van de kans dat de volledige zin letterlijk klopt.",
+ "_condition": "C2_blind",
+ "_clip": "bontenbal_b",
+ "_model": "gpt-6.3-astra"
+}

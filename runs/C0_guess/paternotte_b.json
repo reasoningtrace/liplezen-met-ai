@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "hebben we vorige week met elkaar gezien hoe dat zijn beloop heeft gehad. En dat is in feite een heel belangrijk handwerk voor wat je met die begrotingen vervolgens kan doen. Ik heb het idee dat op die begrotingen al flink",
+ "transcript": "Voorzitter, ik denk dat heel veel mensen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag in vredesnaam mee bezig zijn. En ik snap dat heel goed.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik denk dat heel veel mensen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag in vredesnaam mee bezig zijn.",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En ik snap dat heel goed.",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Speculatieve reconstructie op basis van de politieke context, Paternotttes spreekstijl en een spreektempo van ongeveer 150 woorden per minuut. Zonder beeld, geluid of bronmateriaal is de letterlijke formulering niet vast te stellen. De percentages betreffen de kans op een woordelijk juiste reconstructie.",
+ "_condition": "C0_guess",
+ "_clip": "paternotte_b",
+ "_model": "gpt-6.3-astra"
+}

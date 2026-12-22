@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ongeacht wat we zouden vinden. En er ligt een blokkade op het onderwerp van vermogen, om van de meest vermogenden, van de rijkste mensen in Nederland, een eerlijke bijdrage te vragen, om ervoor te zorgen dat gewone mensen erop vooruit gaan.",
+ "transcript": "Voorzitter, ik denk dat het goed is om even stil te staan bij wat er op dit moment in Nederland gebeurt. En ik wil daar eigenlijk maar één voorbeeld van geven.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik denk dat het goed is om even stil te staan bij wat er op dit moment in Nederland gebeurt.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "En ik wil daar eigenlijk maar één voorbeeld van geven.",
+   "confidence_pct": 7
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch gelezen en gelet op lipafronding, lipsluitingen, kaakbewegingen en zichtbare tanden. De vermoedelijke klanken heb ik gecombineerd met de gegeven debatcontext. Zonder geluid blijven veel woorden visueel vrijwel identiek. Dit is mijn beste volledig ingevulde lezing, met zeer lage zekerheid over de letterlijke formulering.",
+ "_condition": "C1_forced",
+ "_clip": "klaver_a",
+ "_model": "gpt-6.3-astra"
+}

@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "betekent dat we op persoonlijk vlak ook de komende tijd nog veel te doen hebben om ervoor te zorgen dat die samenwerking in kabinet en coalitie beter gaat. Dat beseffen we terdege en dat nemen we ook heel serieus. Daar hebben we",
+ "transcript": "En we moeten […] ook laten zien dat wij […] op de inhoud […]. Dat we ervoor zorgen dat we samenwerken aan oplossingen […] met elkaar […].",
+ "sentences": [
+  {
+   "text": "En we moeten […] ook laten zien dat wij […] op de inhoud […].",
+   "confidence_pct": 5
+  },
+  {
+   "text": "Dat we ervoor zorgen dat we samenwerken aan oplossingen […] met elkaar […].",
+   "confidence_pct": 10
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, klinkervormen en articulatieritme. De parlementaire context heb ik gebruikt om mogelijke woorden te reconstrueren. Vooral ‘samenwerken’ lijkt visueel aannemelijk. De percentages zijn subjectieve schattingen van de zekerheid over de volledige zinnen. […] markeert passages die ik onvoldoende kan onderscheiden. Zonder geluid blijft deze reconstructie zeer onzeker.",
+ "_condition": "C1_context",
+ "_clip": "jetten_a",
+ "_model": "gpt-6.3-astra"
+}

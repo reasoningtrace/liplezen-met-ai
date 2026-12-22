@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ongeacht wat we zouden vinden. En er ligt een blokkade op het onderwerp van vermogen, om van de meest vermogenden, van de rijkste mensen in Nederland, een eerlijke bijdrage te vragen, om ervoor te zorgen dat gewone mensen erop vooruit gaan.",
+ "transcript": "Voorzitter, het kabinet is gered. Maar ik heb eigenlijk maar één vraag aan de minister-president. Wat is er nou voor de mensen thuis veranderd?",
+ "sentences": [
+  {
+   "text": "Voorzitter, het kabinet is gered.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Maar ik heb eigenlijk maar één vraag aan de minister-president.",
+   "confidence_pct": 2
+  },
+  {
+   "text": "Wat is er nou voor de mensen thuis veranderd?",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Dit is een speculatieve reconstructie op basis van de politieke context, Klavers gebruikelijke spreekstijl en een geschat spreektempo van 125 woorden per minuut. Zonder beeld of geluid kan ik de daadwerkelijke bewoordingen niet vaststellen. De percentages geven mijn geschatte zekerheid over de letterlijke formulering weer.",
+ "_condition": "C0_guess",
+ "_clip": "klaver_a",
+ "_model": "gpt-6.3-astra"
+}

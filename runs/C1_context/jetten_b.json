@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het kabinet in samenspraak met de coalitiefracties heel duidelijk kiezen met welke partijen we dat gaan doen, zodat je die gesprekken ook goed kan afronden met elkaar. Maar we constateren ook dat heel veel partijen hier vanavond zeggen wij willen",
+ "transcript": "… vandaag de vraag of we … als kabinet samen met de coalitie … En de vraag die we vandaag moeten stellen, voorzitter, is … Hoe zit het met … over de komende tijd, voorzitter …",
+ "sentences": [
+  {
+   "text": "… vandaag de vraag of we … als kabinet samen met de coalitie …",
+   "confidence_pct": 15
+  },
+  {
+   "text": "En de vraag die we vandaag moeten stellen, voorzitter, is …",
+   "confidence_pct": 10
+  },
+  {
+   "text": "Hoe zit het met … over de komende tijd, voorzitter …",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipronding, lipsluiting, zichtbare tanden en kaakbewegingen. Vooral ‘kabinet’ en ‘samen met’ lijken visueel te passen. De debatcontext helpt bij het invullen van mogelijke woorden. De reconstructie is zeer onzeker. De puntjes markeren passages die ik onvoldoende kan onderscheiden. De percentages zijn subjectieve schattingen van de kans dat de weergegeven formulering letterlijk klopt. Ik heb geen hulpmiddelen of externe bronnen gebruikt.",
+ "_condition": "C1_context",
+ "_clip": "jetten_b",
+ "_model": "gpt-6.3-astra"
+}

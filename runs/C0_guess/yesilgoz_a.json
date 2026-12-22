@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "toen GroenLinks PvdA bij zat en nu Pro, ook aangegeven dat het op inhoud, waar je elkaar wel ziet, dat je er ook prima kunt werken. Dus in de onderhandelingen of in de gesprekken, moet ik zeggen, van de afgelopen",
+ "transcript": "Voorzitter, ik denk dat heel veel mensen thuis de afgelopen dagen hebben gedacht, waar zijn ze in Den Haag in hemelsnaam mee bezig? En eerlijk gezegd kan ik me dat heel goed voorstellen.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik denk dat heel veel mensen thuis de afgelopen dagen hebben gedacht, waar zijn ze in Den Haag in hemelsnaam mee bezig?",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En eerlijk gezegd kan ik me dat heel goed voorstellen.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van de opgegeven politieke context, de spreekstijl van Yeşilgöz en een geschat spreektempo van 32 woorden in 12 seconden. Zonder beeld of geluid kan ik de daadwerkelijke bewoordingen niet vaststellen. De percentages betreffen de geschatte kans op een woordelijk juiste reconstructie.",
+ "_condition": "C0_guess",
+ "_clip": "yesilgoz_a",
+ "_model": "gpt-6.3-astra"
+}

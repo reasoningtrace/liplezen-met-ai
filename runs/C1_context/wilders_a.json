@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het is kiezersbedrog. En er zal politiek ook helemaal niets veranderen. Helemaal niets. Er wordt nog steeds niet gekozen tussen samenwerken met links of rechts.",
+ "transcript": "[…] de mensen […] De Haagse politiek […] alleen maar met zichzelf […] de Kamer […] politiek […]",
+ "sentences": [
+  {
+   "text": "[…] de mensen […]",
+   "confidence_pct": 10
+  },
+  {
+   "text": "De Haagse politiek […] alleen maar met zichzelf […]",
+   "confidence_pct": 15
+  },
+  {
+   "text": "[…] de Kamer […] politiek […]",
+   "confidence_pct": 8
+  }
+ ],
+ "method_notes": "Ik heb alle 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondopening, klinkervormen en articulatieritme. De opgegeven debatcontext heb ik gebruikt om mogelijke woorden te reconstrueren. Vooral ‘Haagse politiek’ lijkt visueel aannemelijk. De overige woorden zijn grotendeels speculatief. De percentages zijn subjectieve schattingen. Ook de zinsgrenzen zijn onzeker. […] markeert passages die ik onvoldoende kan onderscheiden. Een betrouwbare letterlijke transcriptie is op basis van deze beelden alleen niet mogelijk.",
+ "_condition": "C1_context",
+ "_clip": "wilders_a",
+ "_model": "gpt-6.3-astra"
+}

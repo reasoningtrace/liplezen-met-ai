@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "op de begroting, dan kunnen we daarmee stappen zetten naar die oppositiepartijen en dan kan daar op die manier steun ontstaan. Dat is niet gebeurd. Dat is niet gelukt. In ieder geval niet voor het belastingplan. Dus dat zal op een andere manier moeten. En ik lees ook",
+ "transcript": "Voorzitter, ik denk dat heel veel mensen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag in vredesnaam mee bezig zijn. En dat snap ik heel goed.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik denk dat heel veel mensen zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag in vredesnaam mee bezig zijn.",
+   "confidence_pct": 0
+  },
+  {
+   "text": "En dat snap ik heel goed.",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van de politieke context, parlementair taalgebruik en een spreektempo van ongeveer 150 woorden per minuut. Zonder beeld of geluid is de letterlijke formulering niet vast te stellen. De percentages betreffen de geschatte kans op een woordelijk juiste zin, afgerond op hele procenten.",
+ "_condition": "C0_guess",
+ "_clip": "paternotte_a",
+ "_model": "gpt-6.3-astra"
+}

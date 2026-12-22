@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ik heb daar in de afgelopen weken ook goede gesprekken over gehad met de heer Vermeer, overigens ook met de heer Eerdmans en de heer Stoffer. En ja, we zijn daar in die tijd niet uitgekomen. Maar we hebben wel goede gesprekken gehad en ook gekeken",
+ "transcript": "Dat ook de bereidheid er is bij heel veel landen om die vervolgens ook in te zetten. Maar wat je ziet, is dat er de afgelopen tijd bijvoorbeeld met Oekraïne heel veel overleg is geweest.",
+ "sentences": [
+  {
+   "text": "Dat ook de bereidheid er is bij heel veel landen om die vervolgens ook in te zetten.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Maar wat je ziet, is dat er de afgelopen tijd bijvoorbeeld met Oekraïne heel veel overleg is geweest.",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipronding, lipsluiting, kaakbewegingen en zichtbare tanden. Daaruit heb ik mogelijke Nederlandse woordcombinaties afgeleid, aangevuld vanuit de parlementaire context. De percentages zijn mijn subjectieve inschatting van de kans dat de volledige zin letterlijk klopt. Vooral de inhoudelijke woorden zijn speculatief. Zonder geluid is deze reconstructie zeer onzeker.",
+ "_condition": "C2_blind",
+ "_clip": "brekelmans_b",
+ "_model": "gpt-6.3-astra"
+}

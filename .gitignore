@@ -1,0 +1,11 @@
+# beeld en geluid van de Tweede Kamer horen niet in deze repo
+raw/
+clips/
+work/
+*.mp4
+*.png
+*.jpg
+__pycache__/
+*.pyc
+*.events.jsonl
+*.stderr.txt

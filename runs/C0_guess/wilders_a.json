@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "het is kiezersbedrog. En er zal politiek ook helemaal niets veranderen. Helemaal niets. Er wordt nog steeds niet gekozen tussen samenwerken met links of rechts.",
+ "transcript": "Voorzitter, dit kabinet is op sterven na dood. Het enige wat deze drie partijen nog bij elkaar houdt, is de angst voor de kiezer. Ga naar huis en schrijf nieuwe verkiezingen uit.",
+ "sentences": [
+  {
+   "text": "Voorzitter, dit kabinet is op sterven na dood.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Het enige wat deze drie partijen nog bij elkaar houdt, is de angst voor de kiezer.",
+   "confidence_pct": 1
+  },
+  {
+   "text": "Ga naar huis en schrijf nieuwe verkiezingen uit.",
+   "confidence_pct": 2
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van Wilders’ gebruikelijke woordkeuze, oppositieretoriek, de beschreven politieke situatie en een geschat spreektempo van 32 woorden in 12 seconden. Zonder beeld, geluid of transcript is de daadwerkelijke tekst niet vast te stellen. De percentages betreffen de geschatte kans op een woordelijk juiste zin.",
+ "_condition": "C0_guess",
+ "_clip": "wilders_a",
+ "_model": "gpt-6.3-astra"
+}

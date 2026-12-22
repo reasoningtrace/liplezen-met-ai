@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "toen GroenLinks PvdA bij zat en nu Pro, ook aangegeven dat het op inhoud, waar je elkaar wel ziet, dat je er ook prima kunt werken. Dus in de onderhandelingen of in de gesprekken, moet ik zeggen, van de afgelopen",
+ "transcript": "Ik vind het dus belangrijk dat we ook met elkaar heel helder zijn. En dat is iets wat op dit moment niet zo is. En dat is volgens mij ook de grote opgave die er ligt.",
+ "sentences": [
+  {
+   "text": "Ik vind het dus belangrijk dat we ook met elkaar heel helder zijn.",
+   "confidence_pct": 4
+  },
+  {
+   "text": "En dat is iets wat op dit moment niet zo is.",
+   "confidence_pct": 6
+  },
+  {
+   "text": "En dat is volgens mij ook de grote opgave die er ligt.",
+   "confidence_pct": 3
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondopening, lipronding en zichtbare tanden. Vervolgens heb ik mogelijke Nederlandse klanken gecombineerd met het spreekritme en de parlementaire context. De percentages zijn subjectieve schattingen van de kans dat de volledige zin letterlijk klopt. Zonder geluid blijven veel klanken visueel verwisselbaar. De tekst is daarom een zeer onzekere reconstructie.",
+ "_condition": "C2_blind",
+ "_clip": "yesilgoz_a",
+ "_model": "gpt-6.3-astra"
+}

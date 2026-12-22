@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "ik heb daar in de afgelopen weken ook goede gesprekken over gehad met de heer Vermeer, overigens ook met de heer Eerdmans en de heer Stoffer. En ja, we zijn daar in die tijd niet uitgekomen. Maar we hebben wel goede gesprekken gehad en ook gekeken",
+ "transcript": "[…] ook bij […] met […] met […] om […] worden. Maar […] als het gaat om […] waar we […] moment […].",
+ "sentences": [
+  {
+   "text": "[…] ook bij […] met […] met […] om […] worden.",
+   "confidence_pct": 5
+  },
+  {
+   "text": "Maar […] als het gaat om […] waar we […] moment […].",
+   "confidence_pct": 10
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluiting, mondopening, klinkerronding en spreekritme. De weergegeven woorden zijn voorzichtige hypotheses. De weggelaten passages en zinsgrenzen zijn onzeker. Zonder geluid kan ik geen betrouwbare letterlijke transcriptie reconstrueren. De percentages zijn subjectieve schattingen. Ik heb geen tools of externe bronnen gebruikt.",
+ "_condition": "C1_context",
+ "_clip": "brekelmans_b",
+ "_model": "gpt-6.3-astra"
+}

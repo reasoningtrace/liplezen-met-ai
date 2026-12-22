@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "betekent dat we op persoonlijk vlak ook de komende tijd nog veel te doen hebben om ervoor te zorgen dat die samenwerking in kabinet en coalitie beter gaat. Dat beseffen we terdege en dat nemen we ook heel serieus. Daar hebben we",
+ "transcript": "Maar voorzitter, de afgelopen dagen werd er een groot beroep gedaan op de leden van deze Kamer om te zoeken naar samenwerking en om echt tot resultaten te komen met elkaar. Dat beseffen wij.",
+ "sentences": [
+  {
+   "text": "Maar voorzitter, de afgelopen dagen werd er een groot beroep gedaan op de leden van deze Kamer om te zoeken naar samenwerking en om echt tot resultaten te komen met elkaar.",
+   "confidence_pct": 3
+  },
+  {
+   "text": "Dat beseffen wij.",
+   "confidence_pct": 8
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipronding, lipsluiting, kaakbewegingen en spreekritme. Vooral ‘voorzitter’, ‘samenwerking’ en ‘met elkaar’ lijken herkenbaar. De overige woorden heb ik aangevuld op basis van de mondbewegingen en de parlementaire context. Zonder geluid blijft de volledige transcriptie zeer onzeker. De percentages zijn subjectieve schattingen van de kans dat de hele zin letterlijk klopt.",
+ "_condition": "C2_blind",
+ "_clip": "jetten_a",
+ "_model": "gpt-6.3-astra"
+}

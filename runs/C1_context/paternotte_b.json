@@ -1,0 +1,23 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "hebben we vorige week met elkaar gezien hoe dat zijn beloop heeft gehad. En dat is in feite een heel belangrijk handwerk voor wat je met die begrotingen vervolgens kan doen. Ik heb het idee dat op die begrotingen al flink",
+ "transcript": "[…] de afgelopen dagen […] gesproken. De vraag die nu op tafel ligt […] En ik vraag u om […].",
+ "sentences": [
+  {
+   "text": "[…] de afgelopen dagen […] gesproken.",
+   "confidence_pct": 10
+  },
+  {
+   "text": "De vraag die nu op tafel ligt […]",
+   "confidence_pct": 12
+  },
+  {
+   "text": "En ik vraag u om […].",
+   "confidence_pct": 5
+  }
+ ],
+ "method_notes": "Ik heb de 150 beelden chronologisch bekeken en gelet op lipsluitingen, mondrondingen, kaakbewegingen en spreekpauzes. De debatcontext heb ik gebruikt om mogelijke woorden te reconstrueren. Zonder geluid zijn veel klanken visueel nauwelijks te onderscheiden. De tekst is daarom een zeer onzekere reconstructie. […] markeert passages die ik niet kon ontcijferen.",
+ "_condition": "C1_context",
+ "_clip": "paternotte_b",
+ "_model": "gpt-6.3-astra"
+}

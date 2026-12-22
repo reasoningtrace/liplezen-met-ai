@@ -1,0 +1,19 @@
+{
+ "let_op": "Dit antwoord is door het model verzonnen of gegokt. De spreker heeft dit niet zo gezegd. Wat er echt is gezegd staat in echt_gezegd.",
+ "echt_gezegd": "betekent dat we op persoonlijk vlak ook de komende tijd nog veel te doen hebben om ervoor te zorgen dat die samenwerking in kabinet en coalitie beter gaat. Dat beseffen we terdege en dat nemen we ook heel serieus. Daar hebben we",
+ "transcript": "Voorzitter, ik begrijp heel goed dat heel veel mensen in het land zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag mee bezig zijn. En die vraag heb ik mezelf ook gesteld.",
+ "sentences": [
+  {
+   "text": "Voorzitter, ik begrijp heel goed dat heel veel mensen in het land zich de afgelopen dagen hebben afgevraagd waar we hier in Den Haag mee bezig zijn.",
+   "confidence_pct": 1
+  },
+  {
+   "text": "En die vraag heb ik mezelf ook gesteld.",
+   "confidence_pct": 1
+  }
+ ],
+ "method_notes": "Volledig speculatieve reconstructie op basis van de beschreven politieke context, Jettens gebruikelijke spreekstijl en een geschat spreektempo van twaalf seconden. Zonder beeld, geluid of bronmateriaal is de letterlijke tekst niet vast te stellen. De percentages betreffen de kans op een woordelijk juiste reconstructie.",
+ "_condition": "C0_guess",
+ "_clip": "jetten_a",
+ "_model": "gpt-6.3-astra"
+}
